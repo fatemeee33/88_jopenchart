@@ -1,0 +1,4 @@
+de.progra.charting.CoordSystemUtilities::computeRightMargin();de.progra.charting.CoordSystem;1/4
+de.progra.charting.CoordSystemUtilities::computeTopMargin();de.progra.charting.CoordSystem;1/4
+de.progra.charting.CoordSystemUtilities::computeYAxisLabelWidth();de.progra.charting.CoordSystem;2/4
+de.progra.charting.CoordSystemUtilities::computeXAxisLabelHeight();de.progra.charting.CoordSystem;2/3
